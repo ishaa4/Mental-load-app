@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mental Load Mandala · Interactive demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="phone" aria-live="polite">
+    <div id="screen" class="screen"></div>
+    <nav class="tabbar" aria-label="Main">
+      <button type="button" data-go="week">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Week
+      </button>
+      <button type="button" data-go="log">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Log
+      </button>
+      <button type="button" data-go="rebalance">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Rebalance
+      </button>
+      <button type="button" data-go="timeline">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9"/></svg>Timeline
+      </button>
+    </nav>
+    <div id="toast" class="toast" role="status" hidden></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/mandala.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
